@@ -39,8 +39,8 @@ During development, the Brayden Pro manikin records the true time and depth of e
 Needs Python 3.11 or later.
 
 ```powershell
-git clone https://github.com/<owner>/cpr-coach.git
-cd cpr-coach
+git clone https://github.com/cbryant6/Multicare-Sponsored-Capstone---CPR-Coach-smart-glasses-that-coach-chest-compressions.git
+cd Multicare-Sponsored-Capstone---CPR-Coach-smart-glasses-that-coach-chest-compressions
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
