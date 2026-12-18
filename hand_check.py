@@ -12,10 +12,10 @@ hand-tracking model (MediaPipe Hands).
 For each clip it saves <name>_checked.mp4 (or .jpg), so you can see what the
 computer saw, and <name>_checked.csv with one row per frame.
 
-Read the COMPARISON, not the absolute numbers. A hand sits a few centimetres
-above the chest, so seen at a slant it looks 2 to 3 cm away from where it is.
-That shift is about the same in every clip filmed from the same place, so the
-difference between two clips is what to trust.
+Trust the COMPARISON with the correct clip more than the absolute numbers. A
+hand sits a few centimetres above the chest, so seen at a slant it can look 2
+to 3 cm away from where it is. That shift is about the same in every clip
+filmed from the same place, so it cancels out in a comparison.
 """
 
 from __future__ import annotations
@@ -47,7 +47,9 @@ PHOTO_TYPES = {".jpg", ".jpeg", ".png", ".bmp"}
 VIDEO_TYPES = {".mp4", ".mov", ".m4v", ".avi"}
 CROPS_MM = (360.0, 280.0, 460.0)    # squares of chest around the target that the hand model looks at
 CROP_PX = 720
-HEEL = 0.25                 # the heel of the hand: a quarter of the way from wrist to middle knuckle
+HEEL = 0.6                  # the point of the top hand that sits over the bottom hand's heel: this far from
+                            # wrist to middle knuckle. Set on one correct clip (Coleman, Dec 18, 2026), then
+                            # checked on two clips with the hands 6 cm off; not yet checked on other people.
 MIN_SEEN = 0.5              # below this share of frames, a clip is not reliable
 
 
